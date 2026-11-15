@@ -1,1 +1,177 @@
-IiIiVHJhbnNjcmlwdCBjbGVhbnVwIGZvciB0aGUgcHVibGlzaGVkIGhvbWlseSB0ZXh0LgoKVHdvIGxheWVycywgYm90aCBmaWRlbGl0eS1wcmVzZXJ2aW5nOiB0aGUgaG9taWxpc3QncyB3b3JkcyBhcmUgdGhlCnByb2R1Y3QsIHNvIGNsZWFudXAgbWF5IHJlcGFpciBob3cgdGhlIHdvcmRzIGFyZSBwcmVzZW50ZWQgYnV0IG5ldmVyCndoaWNoIHdvcmRzIHRoZXkgYXJlLgoKICAxLiBKb2luIHJlcGFpciAoYWx3YXlzIG9uLCBkZXRlcm1pbmlzdGljLCBubyBtb2RlbCkuIFdoaXNwZXIKICAgICBzZWdtZW50cyBzdGl0Y2hlZCB0b2dldGhlciBrZWVwIHRoZWlyIHBlci1zZWdtZW50IGNhc2luZywgc28gYQogICAgIHNlZ21lbnQgdGhhdCByZXN1bWVzIG1pZC1zZW50ZW5jZSBrZWVwcyBhIGNhcGl0YWwgbGV0dGVyCiAgICAgKCIuLi50aGUgaGlnaGVzdCBwZXJzcGVjdGl2ZSBMb29raW5nIGF0IHRoZSB3b3JsZC4uLiIpLCBhbmQgb25lCiAgICAgdGhhdCByZXN1bWVzIGEgbmV3IHNlbnRlbmNlIGluIGxvd2VyY2FzZSBrZWVwcyB0aGUgbG93ZXJjYXNlLgogICAgIHJlcGFpcl9zZWdtZW50cygpIGZpeGVzIGV4YWN0bHkgdGhvc2Ugc2VhbXMgLSBjYXNlIGF0IHNlZ21lbnQKICAgICBqb2lucywgcHJvdGVjdGluZyBuYW1lcyBhbmQgbGl0dXJnaWNhbCB3b3JkcyB0aGF0IGFyZSBjb3JyZWN0bHkKICAgICBjYXBpdGFsaXplZCBtaWQtc2VudGVuY2UgLSBwbHVzIHNwYWNpbmcgYXJvdW5kIHB1bmN0dWF0aW9uLgoKICAyLiBMTE0gcG9saXNoIChvbmx5IHdoZW4gT2xsYW1hIGlzIGVuYWJsZWQgQU5ECiAgICAgRU5BQkxFX1RSQU5TQ1JJUFRfQ0xFQU5VUCBpcyBvbikuIEEgbG9jYWwgbW9kZWwgaXMgYXNrZWQgdG8gZml4CiAgICAgT05MWSBwdW5jdHVhdGlvbiwgY2FwaXRhbGl6YXRpb24sIGFuZCBzZW50ZW5jZSBib3VuZGFyaWVzLiBJdHMKICAgICBvdXRwdXQgaXMgbm90IHRydXN0ZWQ6IGEgZmlkZWxpdHkgZ2F0ZSBjb21wYXJlcyB0aGUgd29yZCBzdHJlYW0KICAgICBiZWZvcmUgYW5kIGFmdGVyLCBhbmQgYW55IHBvbGlzaCB0aGF0IHJld29yZHMsIGRyb3BzLCBvciBhZGRzCiAgICAgbWF0ZXJpYWwgaXMgZGlzY2FyZGVkIGluIGZhdm91ciBvZiB0aGUgam9pbi1yZXBhaXJlZCB0ZXh0LgoKY2xlYW5fcGFyYWdyYXBocygpIGlzIHRoZSBzaW5nbGUgZW50cnkgcG9pbnQgLSBzZWdtZW50cyBpbiwKKHBhcmFncmFwaHMsIG1ldGhvZCkgb3V0LCB3aGVyZSBtZXRob2QgbmFtZXMgd2hhdCBoYXBwZW5lZCwgZm9yIHRoZQpydW4gbG9nLiBUaGUgcmF3IHNlZ21lbnRzIHN0YXkgaW4gdGhlIHdvcmsgZm9sZGVyCihob21pbHlfc2VnbWVudHMuanNvbikgZWl0aGVyIHdheSwgc28gbm90aGluZyB0aGUgcGlwZWxpbmUgcHVibGlzaGVzCmlzIHVucmVjb3ZlcmFibGUuCiIiIgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgZGlmZmxpYgppbXBvcnQgcmUKCmZyb20gYmxvZyBpbXBvcnQgQk9PS1MsIHBhcmFncmFwaHNfZnJvbV9zZWdtZW50cwpmcm9tIGNvbmZpZyBpbXBvcnQgU2V0dGluZ3MKCiMgV29yZHMgdGhhdCBhcmUgY29ycmVjdGx5IGNhcGl0YWxpemVkIG1pZC1zZW50ZW5jZSBpbiBhIGhvbWlseSwgc28gYQojIHNlZ21lbnQgam9pbiBtdXN0IG5ldmVyIGxvd2VyY2FzZSB0aGVtLiBBIHdvcmQgd3JvbmdseSBLRVBUCiMgY2FwaXRhbGl6ZWQgaXMgYSB0eXBvOyBhIG5hbWUgd3JvbmdseSBsb3dlcmNhc2VkIGlzIGEgd29yc2UgZXJyb3IsCiMgc28gdGhpcyBsaXN0IGVycnMgb24gdGhlIGdlbmVyb3VzIHNpZGUuIEJpYmxlIGJvb2tzIGNvbWUgZnJvbQojIGJsb2cuQk9PS1Mgc28gdGhlIHR3byBtb2R1bGVzIGNhbm5vdCBkcmlmdCBhcGFydC4KS0VFUF9DQVBJVEFMSVpFRCA9IHsKICAgICJJIiwgIkknbSIsICJJJ2xsIiwgIkkndmUiLCAiSSdkIiwKICAgICJHb2QiLCAiSmVzdXMiLCAiQ2hyaXN0IiwgIkxvcmQiLCAiSG9seSIsICJTcGlyaXQiLCAiRmF0aGVyIiwgIlNvbiIsCiAgICAiTWFyeSIsICJKb3NlcGgiLCAiQW1lbiIsICJBbGxlbHVpYSIsICJIb3Nhbm5hIiwKICAgICJDYXRob2xpYyIsICJDYXRob2xpY3MiLCAiQ2hyaXN0aWFuIiwgIkNocmlzdGlhbnMiLCAiQ2h1cmNoIiwKICAgICJHb3NwZWwiLCAiRXVjaGFyaXN0IiwgIkNvbW11bmlvbiIsICJNYXNzIiwgIlNjcmlwdHVyZSIsICJCaWJsZSIsCiAgICAiUG9wZSIsICJTYWludCIsICJTdCIsICJTYWNyYW1lbnRzIiwgIlNhY3JhbWVudCIsCiAgICAiU3VuZGF5IiwgIk1vbmRheSIsICJUdWVzZGF5IiwgIldlZG5lc2RheSIsICJUaHVyc2RheSIsICJGcmlkYXkiLAogICAgIlNhdHVyZGF5IiwKICAgICJKYW51YXJ5IiwgIkZlYnJ1YXJ5IiwgIk1hcmNoIiwgIkFwcmlsIiwgIk1heSIsICJKdW5lIiwgIkp1bHkiLAogICAgIkF1Z3VzdCIsICJTZXB0ZW1iZXIiLCAiT2N0b2JlciIsICJOb3ZlbWJlciIsICJEZWNlbWJlciIsCn0gfCBzZXQoQk9PS1MpCgpfVEVSTUlOQUwgPSByZS5jb21waWxlKHIiIiJbLiE/4oCmXVsiJ+KAneKAmSlcXV0qXHMqJCIiIikKX0ZJUlNUX1dPUkQgPSByZS5jb21waWxlKHIiIiJeKFxzKlsiJ+KAnOKAmChcW10/KShbQS1aYS16XSspIiIiKQpfU1BBQ0VfQkVGT1JFX1BVTkNUID0gcmUuY29tcGlsZShyIlxzKyhbLC47OiE/4oCmXSkiKQoKUE9MSVNIX01JTl9GSURFTElUWSA9IDAuOTAKCgpkZWYgcmVwYWlyX3NlZ21lbnRzKHNlZ21lbnRzOiBsaXN0W2RpY3RdKSAtPiBsaXN0W2RpY3RdOgogICAgIiIiUmV0dXJuIGNvcGllcyBvZiB0aGUgc2VnbWVudHMgd2l0aCBqb2luIGNhc2luZyByZXBhaXJlZC4KCiAgICBBIHNlZ21lbnQgaXMgYSBjb250aW51YXRpb24gd2hlbiB0aGUgcHJldmlvdXMgc2VnbWVudCBkb2VzIG5vdAogICAgZW5kIHdpdGggdGVybWluYWwgcHVuY3R1YXRpb247IGEgY2FwaXRhbGl6ZWQgZmlyc3Qgd29yZCBhdCBzdWNoIGEKICAgIGpvaW4gaXMgbG93ZXJlZCB1bmxlc3MgaXQgaXMgYSBuYW1lL2xpdHVyZ2ljYWwgd29yZCBvciBhbgogICAgYWxsLWNhcHMgdG9rZW4gKGUuZy4gIklJIiBpbiBWYXRpY2FuIElJKS4gQXQgYSBzZW50ZW5jZSBib3VuZGFyeQogICAgdGhlIG1pcnJvciBmaXggYXBwbGllczogYSBsb3dlcmNhc2UgZmlyc3Qgd29yZCBpcyBjYXBpdGFsaXplZC4iIiIKICAgIG91dDogbGlzdFtkaWN0XSA9IFtdCiAgICBwcmV2X3Rlcm1pbmFsID0gVHJ1ZSAgIyBUaGUgdHJhbnNjcmlwdCBzdGFydCBpcyBhIHNlbnRlbmNlIHN0YXJ0LgogICAgZm9yIHNlZyBpbiBzZWdtZW50czoKICAgICAgICB0ZXh0ID0gIiAiLmpvaW4oKHNlZy5nZXQoInRleHQiKSBvciAiIikuc3BsaXQoKSkKICAgICAgICB0ZXh0ID0gX1NQQUNFX0JFRk9SRV9QVU5DVC5zdWIociJcMSIsIHRleHQpCiAgICAgICAgaWYgdGV4dDoKICAgICAgICAgICAgbSA9IF9GSVJTVF9XT1JELm1hdGNoKHRleHQpCiAgICAgICAgICAgIGlmIG06CiAgICAgICAgICAgICAgICBwcmVmaXgsIHdvcmQgPSBtLmdyb3VwKDEpLCBtLmdyb3VwKDIpCiAgICAgICAgICAgICAgICByZXN0ID0gdGV4dFttLmVuZCgpOl0KICAgICAgICAgICAgICAgIGlmIHByZXZfdGVybWluYWwgYW5kIHdvcmRbMF0uaXNsb3dlcigpOgogICAgICAgICAgICAgICAgICAgIHdvcmQgPSB3b3JkWzBdLnVwcGVyKCkgKyB3b3JkWzE6XQogICAgICAgICAgICAgICAgZWxpZiAobm90IHByZXZfdGVybWluYWwgYW5kIHdvcmRbMF0uaXN1cHBlcigpCiAgICAgICAgICAgICAgICAgICAgICBhbmQgbm90IHdvcmQuaXN1cHBlcigpCiAgICAgICAgICAgICAgICAgICAgICBhbmQgd29yZCBub3QgaW4gS0VFUF9DQVBJVEFMSVpFRCk6CiAgICAgICAgICAgICAgICAgICAgd29yZCA9IHdvcmRbMF0ubG93ZXIoKSArIHdvcmRbMTpdCiAgICAgICAgICAgICAgICB0ZXh0ID0gcHJlZml4ICsgd29yZCArIHJlc3QKICAgICAgICAgICAgcHJldl90ZXJtaW5hbCA9IGJvb2woX1RFUk1JTkFMLnNlYXJjaCh0ZXh0KSkKICAgICAgICBmaXhlZCA9IGRpY3Qoc2VnKQogICAgICAgIGZpeGVkWyJ0ZXh0Il0gPSB0ZXh0CiAgICAgICAgb3V0LmFwcGVuZChmaXhlZCkKICAgIHJldHVybiBvdXQKCgpkZWYgX3dvcmRzKHRleHQ6IHN0cikgLT4gbGlzdFtzdHJdOgogICAgcmV0dXJuIHJlLmZpbmRhbGwociJbYS16MC05J10rIiwgdGV4dC5sb3dlcigpKQoKCmRlZiBmaWRlbGl0eV9yYXRpbyhyYXc6IHN0ciwgcG9saXNoZWQ6IHN0cikgLT4gZmxvYXQ6CiAgICAiIiJXb3JkLXN0cmVhbSBzaW1pbGFyaXR5IDAuLjEgKHdvcmQgT1JERVIgbWF0dGVycykuIFB1bmN0dWF0aW9uLAogICAgY2FwaXRhbGl6YXRpb24sIGFuZCBwYXJhZ3JhcGhpbmcgY2hhbmdlcyBsZWF2ZSB0aGlzIGF0IH4xLjA7CiAgICByZXdvcmRpbmcsIGRyb3BwaW5nLCBvciBpbnZlbnRpbmcgbWF0ZXJpYWwgcHVsbHMgaXQgZG93bi4iIiIKICAgIGEsIGIgPSBfd29yZHMocmF3KSwgX3dvcmRzKHBvbGlzaGVkKQogICAgaWYgbm90IGEgb3Igbm90IGI6CiAgICAgICAgcmV0dXJuIDAuMAogICAgcmV0dXJuIGRpZmZsaWIuU2VxdWVuY2VNYXRjaGVyKGE9YSwgYj1iLCBhdXRvanVuaz1GYWxzZSkucmF0aW8oKQoKCmRlZiBmaWRlbGl0eV9vayhyYXc6IHN0ciwgcG9saXNoZWQ6IHN0ciwKICAgICAgICAgICAgICAgIG1pbl9yYXRpbzogZmxvYXQgPSBQT0xJU0hfTUlOX0ZJREVMSVRZKSAtPiBib29sOgogICAgIiIiVGhlIHBvbGlzaCBnYXRlOiBzYW1lIHdvcmRzLCBpbiB0aGUgc2FtZSBvcmRlciwgaW4gdGhlIHNhbWUKICAgIGFtb3VudCAod29yZCBjb3VudCB3aXRoaW4gKy8tMTIlIGNhdGNoZXMgc3VtbWFyaXNpbmcgYW5kCiAgICBwYWRkaW5nIGV2ZW4gd2hlbiB0aGUgc2hhcmVkIHdvcmRzIHN0aWxsIGFsaWduKS4iIiIKICAgIGlmIG5vdCBwb2xpc2hlZC5zdHJpcCgpOgogICAgICAgIHJldHVybiBGYWxzZQogICAgYSwgYiA9IGxlbihfd29yZHMocmF3KSksIGxlbihfd29yZHMocG9saXNoZWQpKQogICAgaWYgYSA9PSAwIG9yIG5vdCAoMC44OCA8PSBiIC8gYSA8PSAxLjEyKToKICAgICAgICByZXR1cm4gRmFsc2UKICAgIHJldHVybiBmaWRlbGl0eV9yYXRpbyhyYXcsIHBvbGlzaGVkKSA+PSBtaW5fcmF0aW8KCgpfUE9MSVNIX1BST01QVCA9ICgKICAgICJZb3UgYXJlIGEgY29weWVkaXRvciBwcmVwYXJpbmcgYSBDYXRob2xpYyBob21pbHkgdHJhbnNjcmlwdCBmb3IgIgogICAgInB1YmxpY2F0aW9uLiBGaXggT05MWSBwdW5jdHVhdGlvbiwgY2FwaXRhbGl6YXRpb24sIGFuZCBzZW50ZW5jZSAiCiAgICAiYm91bmRhcmllcywgYW5kIGtlZXAgdGhlIGV4aXN0aW5nIHBhcmFncmFwaCBicmVha3MgKGJsYW5rIGxpbmVzKSAiCiAgICAid2hlcmUgdGhleSBhcmUuIERvIE5PVCBhZGQsIHJlbW92ZSwgcmVwbGFjZSwgb3IgcmVvcmRlciBhbnkgIgogICAgIndvcmRzLiBEbyBOT1QgYWRkIGhlYWRpbmdzLCBjb21tZW50cywgb3IgcXVvdGF0aW9uIG1hcmtzIGFyb3VuZCAiCiAgICAidGhlIHRleHQuIFJlcGx5IHdpdGggT05MWSB0aGUgY29ycmVjdGVkIHRyYW5zY3JpcHQuXG5cbiIKKQoKCmRlZiBwb2xpc2hfcGFyYWdyYXBocyhzZXR0aW5nczogU2V0dGluZ3MsCiAgICAgICAgICAgICAgICAgICAgICBwYXJhZ3JhcGhzOiBsaXN0W3N0cl0pIC0+IGxpc3Rbc3RyXSB8IE5vbmU6CiAgICAiIiJBc2sgdGhlIGxvY2FsIExMTSB0byBwb2xpc2ggdGhlIHBhcmFncmFwaHMuIFJldHVybnMgTm9uZSBvbgogICAgYW55IGZhaWx1cmUgKHNlcnZlciBkb3duLCBiYWQgcmVzcG9uc2UpIC0gY2xlYW51cCBtdXN0IG5ldmVyIGJlCiAgICB0aGUgcmVhc29uIGEgaG9taWx5IGZhaWxzIHRvIHB1Ymxpc2guIiIiCiAgICB0cnk6CiAgICAgICAgaW1wb3J0IHJlcXVlc3RzCgogICAgICAgIHJlc3AgPSByZXF1ZXN0cy5wb3N0KAogICAgICAgICAgICBmIntzZXR0aW5ncy5vbGxhbWFfaG9zdH0vYXBpL2dlbmVyYXRlIiwKICAgICAgICAgICAganNvbj17Im1vZGVsIjogc2V0dGluZ3Mub2xsYW1hX21vZGVsLAogICAgICAgICAgICAgICAgICAicHJvbXB0IjogX1BPTElTSF9QUk9NUFQgKyAiXG5cbiIuam9pbihwYXJhZ3JhcGhzKSwKICAgICAgICAgICAgICAgICAgInN0cmVhbSI6IEZhbHNlfSwKICAgICAgICAgICAgdGltZW91dD02MDAsCiAgICAgICAgKQogICAgICAgIHJlc3AucmFpc2VfZm9yX3N0YXR1cygpCiAgICAgICAgb3V0ID0gKHJlc3AuanNvbigpLmdldCgicmVzcG9uc2UiKSBvciAiIikuc3RyaXAoKQogICAgICAgIGlmIG5vdCBvdXQ6CiAgICAgICAgICAgIHJldHVybiBOb25lCiAgICAgICAgcmV0dXJuIFtwLnN0cmlwKCkgZm9yIHAgaW4gb3V0LnNwbGl0KCJcblxuIikgaWYgcC5zdHJpcCgpXQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICByZXR1cm4gTm9uZQoKCmRlZiBjbGVhbl9wYXJhZ3JhcGhzKHNldHRpbmdzOiBTZXR0aW5ncywKICAgICAgICAgICAgICAgICAgICAgc2VnbWVudHM6IGxpc3RbZGljdF0pIC0+IHR1cGxlW2xpc3Rbc3RyXSwgc3RyXToKICAgICIiIlNlZ21lbnRzIC0+IChwdWJsaXNoZWQgcGFyYWdyYXBocywgbWV0aG9kKSBmb3Igb25lIGhvbWlseS4KCiAgICBNZXRob2QgaXMgImpvaW4tcmVwYWlyIiB3aGVuIG9ubHkgdGhlIGRldGVybWluaXN0aWMgbGF5ZXIgcmFuCiAgICAob3IgdGhlIHBvbGlzaCB3YXMgdW5hdmFpbGFibGUvcmVqZWN0ZWQgLSB0aGUgcmVhc29uIGlzIGluIHRoZQogICAgc3RyaW5nLCBmb3IgdGhlIHJ1biBsb2cpLCAibGxtLXBvbGlzaCIgd2hlbiB0aGUgZ2F0ZWQgTExNIG91dHB1dAogICAgd2FzIGFjY2VwdGVkLiIiIgogICAgcGFyYWdyYXBocyA9IHBhcmFncmFwaHNfZnJvbV9zZWdtZW50cyhyZXBhaXJfc2VnbWVudHMoc2VnbWVudHMpKQogICAgaWYgbm90IChzZXR0aW5ncy5lbmFibGVfb2xsYW1hIGFuZCBzZXR0aW5ncy5lbmFibGVfdHJhbnNjcmlwdF9jbGVhbnVwKToKICAgICAgICByZXR1cm4gcGFyYWdyYXBocywgImpvaW4tcmVwYWlyIgogICAgcG9saXNoZWQgPSBwb2xpc2hfcGFyYWdyYXBocyhzZXR0aW5ncywgcGFyYWdyYXBocykKICAgIGlmIHBvbGlzaGVkIGlzIE5vbmU6CiAgICAgICAgcmV0dXJuIHBhcmFncmFwaHMsICJqb2luLXJlcGFpciAocG9saXNoIHVuYXZhaWxhYmxlKSIKICAgIHJhd190ZXh0ID0gIiAiLmpvaW4ocGFyYWdyYXBocykKICAgIHBvbGlzaGVkX3RleHQgPSAiICIuam9pbihwb2xpc2hlZCkKICAgIGlmIGZpZGVsaXR5X29rKHJhd190ZXh0LCBwb2xpc2hlZF90ZXh0KToKICAgICAgICByZXR1cm4gcG9saXNoZWQsICJsbG0tcG9saXNoIgogICAgcmV0dXJuIHBhcmFncmFwaHMsICgKICAgICAgICAiam9pbi1yZXBhaXIgKHBvbGlzaCByZWplY3RlZDogZmlkZWxpdHkgIgogICAgICAgIGYie2ZpZGVsaXR5X3JhdGlvKHJhd190ZXh0LCBwb2xpc2hlZF90ZXh0KTouMmZ9ICIKICAgICAgICBmIjwge1BPTElTSF9NSU5fRklERUxJVFl9KSIKICAgICkK
+"""Transcript cleanup for the published homily text.
+
+Two layers, both fidelity-preserving: the homilist's words are the
+product, so cleanup may repair how the words are presented but never
+which words they are.
+
+  1. Join repair (always on, deterministic, no model). Whisper
+     segments stitched together keep their per-segment casing, so a
+     segment that resumes mid-sentence keeps a capital letter
+     ("...the highest perspective Looking at the world..."), and one
+     that resumes a new sentence in lowercase keeps the lowercase.
+     repair_segments() fixes exactly those seams - case at segment
+     joins, protecting names and liturgical words that are correctly
+     capitalized mid-sentence - plus spacing around punctuation.
+
+  2. LLM polish (only when Ollama is enabled AND
+     ENABLE_TRANSCRIPT_CLEANUP is on). A local model is asked to fix
+     ONLY punctuation, capitalization, and sentence boundaries. Its
+     output is not trusted: a fidelity gate compares the word stream
+     before and after, and any polish that rewords, drops, or adds
+     material is discarded in favour of the join-repaired text.
+
+clean_paragraphs() is the single entry point - segments in,
+(paragraphs, method) out, where method names what happened, for the
+run log. The raw segments stay in the work folder
+(homily_segments.json) either way, so nothing the pipeline publishes
+is unrecoverable.
+"""
+from __future__ import annotations
+
+import difflib
+import re
+
+from blog import BOOKS, paragraphs_from_segments
+from config import Settings
+
+# Words that are correctly capitalized mid-sentence in a homily, so a
+# segment join must never lowercase them. A word wrongly KEPT
+# capitalized is a typo; a name wrongly lowercased is a worse error,
+# so this list errs on the generous side. Bible books come from
+# blog.BOOKS so the two modules cannot drift apart.
+KEEP_CAPITALIZED = {
+    "I", "I'm", "I'll", "I've", "I'd",
+    "God", "Jesus", "Christ", "Lord", "Holy", "Spirit", "Father", "Son",
+    "Mary", "Joseph", "Amen", "Alleluia", "Hosanna",
+    "Catholic", "Catholics", "Christian", "Christians", "Church",
+    "Gospel", "Eucharist", "Communion", "Mass", "Scripture", "Bible",
+    "Pope", "Saint", "St", "Sacraments", "Sacrament",
+    "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday",
+    "Saturday",
+    "January", "February", "March", "April", "May", "June", "July",
+    "August", "September", "October", "November", "December",
+} | set(BOOKS)
+
+_TERMINAL = re.compile(r"""[.!?…]["'”’)\]]*\s*$""")
+_FIRST_WORD = re.compile(r"""^(\s*["'“‘(\[]?)([A-Za-z]+)""")
+_SPACE_BEFORE_PUNCT = re.compile(r"\s+([,.;:!?…])")
+
+POLISH_MIN_FIDELITY = 0.90
+
+
+def repair_segments(segments: list[dict]) -> list[dict]:
+    """Return copies of the segments with join casing repaired.
+
+    A segment is a continuation when the previous segment does not
+    end with terminal punctuation; a capitalized first word at such a
+    join is lowered unless it is a name/liturgical word or an
+    all-caps token (e.g. "II" in Vatican II). At a sentence boundary
+    the mirror fix applies: a lowercase first word is capitalized."""
+    out: list[dict] = []
+    prev_terminal = True  # The transcript start is a sentence start.
+    for seg in segments:
+        text = " ".join((seg.get("text") or "").split())
+        text = _SPACE_BEFORE_PUNCT.sub(r"\1", text)
+        if text:
+            m = _FIRST_WORD.match(text)
+            if m:
+                prefix, word = m.group(1), m.group(2)
+                rest = text[m.end():]
+                if prev_terminal and word[0].islower():
+                    word = word[0].upper() + word[1:]
+                elif (not prev_terminal and word[0].isupper()
+                      and not word.isupper()
+                      and word not in KEEP_CAPITALIZED):
+                    word = word[0].lower() + word[1:]
+                text = prefix + word + rest
+            prev_terminal = bool(_TERMINAL.search(text))
+        fixed = dict(seg)
+        fixed["text"] = text
+        out.append(fixed)
+    return out
+
+
+def _words(text: str) -> list[str]:
+    return re.findall(r"[a-z0-9']+", text.lower())
+
+
+def fidelity_ratio(raw: str, polished: str) -> float:
+    """Word-stream similarity 0..1 (word ORDER matters). Punctuation,
+    capitalization, and paragraphing changes leave this at ~1.0;
+    rewording, dropping, or inventing material pulls it down."""
+    a, b = _words(raw), _words(polished)
+    if not a or not b:
+        return 0.0
+    return difflib.SequenceMatcher(a=a, b=b, autojunk=False).ratio()
+
+
+def fidelity_ok(raw: str, polished: str,
+                min_ratio: float = POLISH_MIN_FIDELITY) -> bool:
+    """The polish gate: same words, in the same order, in the same
+    amount (word count within +/-12% catches summarising and
+    padding even when the shared words still align)."""
+    if not polished.strip():
+        return False
+    a, b = len(_words(raw)), len(_words(polished))
+    if a == 0 or not (0.88 <= b / a <= 1.12):
+        return False
+    return fidelity_ratio(raw, polished) >= min_ratio
+
+
+_POLISH_PROMPT = (
+    "You are a copyeditor preparing a Catholic homily transcript for "
+    "publication. Fix ONLY punctuation, capitalization, and sentence "
+    "boundaries, and keep the existing paragraph breaks (blank lines) "
+    "where they are. Do NOT add, remove, replace, or reorder any "
+    "words. Do NOT add headings, comments, or quotation marks around "
+    "the text. Reply with ONLY the corrected transcript.\n\n"
+)
+
+
+def polish_paragraphs(settings: Settings,
+                      paragraphs: list[str]) -> list[str] | None:
+    """Ask the local LLM to polish the paragraphs. Returns None on
+    any failure (server down, bad response) - cleanup must never be
+    the reason a homily fails to publish."""
+    try:
+        import requests
+
+        resp = requests.post(
+            f"{settings.ollama_host}/api/generate",
+            json={"model": settings.ollama_model,
+                  "prompt": _POLISH_PROMPT + "\n\n".join(paragraphs),
+                  "stream": False},
+            timeout=600,
+        )
+        resp.raise_for_status()
+        out = (resp.json().get("response") or "").strip()
+        if not out:
+            return None
+        return [p.strip() for p in out.split("\n\n") if p.strip()]
+    except Exception:
+        return None
+
+
+def clean_paragraphs(settings: Settings,
+                     segments: list[dict]) -> tuple[list[str], str]:
+    """Segments -> (published paragraphs, method) for one homily.
+
+    Method is "join-repair" when only the deterministic layer ran
+    (or the polish was unavailable/rejected - the reason is in the
+    string, for the run log), "llm-polish" when the gated LLM output
+    was accepted."""
+    paragraphs = paragraphs_from_segments(repair_segments(segments))
+    if not (settings.enable_ollama and settings.enable_transcript_cleanup):
+        return paragraphs, "join-repair"
+    polished = polish_paragraphs(settings, paragraphs)
+    if polished is None:
+        return paragraphs, "join-repair (polish unavailable)"
+    raw_text = " ".join(paragraphs)
+    polished_text = " ".join(polished)
+    if fidelity_ok(raw_text, polished_text):
+        return polished, "llm-polish"
+    return paragraphs, (
+        "join-repair (polish rejected: fidelity "
+        f"{fidelity_ratio(raw_text, polished_text):.2f} "
+        f"< {POLISH_MIN_FIDELITY})"
+    )
