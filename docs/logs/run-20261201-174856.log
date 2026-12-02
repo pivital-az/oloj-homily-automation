@@ -1,0 +1,68 @@
+2026-12-01 17:48:56,984 INFO Target Sunday(s): 2026-11-29 (today local: 2026-12-01)
+2026-12-01 17:48:57,594 INFO Recorder holds 60 parseable MP3 chunk(s).
+2026-12-01 17:48:57,595 INFO 4 chunk(s) match 2026-11-29 -> 4 service(s).
+2026-12-01 17:48:57,595 INFO   2026-11-29 07:00 service (1 file(s))
+2026-12-01 17:48:57,595 INFO   2026-11-29 09:00 service (1 file(s))
+2026-12-01 17:48:57,596 INFO   2026-11-29 11:00 service (1 file(s))
+2026-12-01 17:48:57,596 INFO   2026-11-29 16:00 service (1 file(s))
+2026-12-01 17:48:57,596 INFO Processing Sunday 2026-11-29 (4 service(s)).
+2026-12-01 17:49:19,625 INFO Service 2026-11-29_0700: 1 chunk(s)
+2026-12-01 17:49:23,847 INFO Volume: mean -49.2 dB, peak -20.6 dB
+2026-12-01 17:49:23,847 INFO Pass 1: transcribing full service (small, beam 1, no word timestamps - detection only)...
+2026-12-01 17:49:56,909 INFO Processing audio with duration 01:00:00.039
+2026-12-01 17:50:08,728 INFO VAD filter removed 26:34.135 of audio
+2026-12-01 17:54:16,978 INFO Homily located: 1371-1736 s (6.1 min), confidence 0.90 via rules
+2026-12-01 17:54:16,978 INFO   detect: Start set after Gospel closing at 1371s.
+2026-12-01 17:54:16,978 INFO   detect: End set before post-homily marker at 1736s.
+2026-12-01 17:54:16,978 INFO   detect: Duration 6.1 min is in the expected homily range.
+2026-12-01 17:54:29,288 INFO Pass 2: re-transcribing homily clip (large-v3-turbo, beam 5, no word timestamps)...
+2026-12-01 17:55:25,971 INFO Processing audio with duration 06:08.880
+2026-12-01 17:55:26,736 INFO VAD filter removed 00:51.848 of audio
+2026-12-01 17:58:11,291 INFO Transcript cleanup: join-repair
+2026-12-01 17:58:11,330 INFO Published to Dropbox/parish site: C:\Users\[user]\Dropbox\Homilies\2026-11-29_0700_homily-for-november-29-2026-7-00-am
+2026-12-01 17:58:11,479 INFO Service 2026-11-29_0700: completed
+2026-12-01 17:58:33,020 INFO Service 2026-11-29_0900: 1 chunk(s)
+2026-12-01 17:58:35,255 INFO Volume: mean -48.6 dB, peak -23.2 dB
+2026-12-01 17:58:35,255 INFO Pass 1: transcribing full service (small, beam 1, no word timestamps - detection only)...
+2026-12-01 17:58:47,780 INFO Processing audio with duration 01:00:00.039
+2026-12-01 17:59:05,171 INFO VAD filter removed 27:31.431 of audio
+2026-12-01 18:05:20,468 INFO Homily located: 1416-1793 s (6.3 min), confidence 0.70 via rules
+2026-12-01 18:05:20,470 INFO   detect: Start set after Gospel closing at 1416s.
+2026-12-01 18:05:20,470 INFO   detect: End set at the long silence (66s) at 1793s, earlier than the post-homily marker at 1858s - inferred boundary.
+2026-12-01 18:05:20,470 INFO   detect: Duration 6.3 min is in the expected homily range.
+2026-12-01 18:05:34,542 INFO Pass 2: re-transcribing homily clip (large-v3-turbo, beam 5, no word timestamps)...
+2026-12-01 18:05:35,317 INFO Processing audio with duration 06:20.110
+2026-12-01 18:05:36,332 INFO VAD filter removed 00:33.822 of audio
+2026-12-01 18:09:16,917 INFO Transcript cleanup: join-repair
+2026-12-01 18:09:16,964 INFO Published to Dropbox/parish site: C:\Users\[user]\Dropbox\Homilies\2026-11-29_0900_homily-for-november-29-2026-9-00-am
+2026-12-01 18:09:17,057 INFO Service 2026-11-29_0900: completed
+2026-12-01 18:09:39,003 INFO Service 2026-11-29_1100: 1 chunk(s)
+2026-12-01 18:09:41,416 INFO Volume: mean -50.0 dB, peak -18.0 dB
+2026-12-01 18:09:41,416 INFO Pass 1: transcribing full service (small, beam 1, no word timestamps - detection only)...
+2026-12-01 18:09:52,837 INFO Processing audio with duration 01:00:00.039
+2026-12-01 18:10:05,672 INFO VAD filter removed 22:56.551 of audio
+2026-12-01 18:16:54,183 INFO Homily located: 1682-2376 s (11.6 min), confidence 0.70 via rules
+2026-12-01 18:16:54,183 INFO   detect: Start set after Gospel closing at 1682s.
+2026-12-01 18:16:54,183 INFO   detect: End set at the long silence (35s) at 2376s, earlier than the post-homily marker at 2411s - inferred boundary.
+2026-12-01 18:16:54,183 INFO   detect: Duration 11.6 min is in the expected homily range.
+2026-12-01 18:17:22,439 INFO Pass 2: re-transcribing homily clip (large-v3-turbo, beam 5, no word timestamps)...
+2026-12-01 18:17:23,832 INFO Processing audio with duration 11:38.700
+2026-12-01 18:17:25,889 INFO VAD filter removed 00:36.812 of audio
+2026-12-01 18:24:45,976 INFO Transcript cleanup: join-repair
+2026-12-01 18:24:46,017 INFO Published to Dropbox/parish site: C:\Users\[user]\Dropbox\Homilies\2026-11-29_1100_homily-for-november-29-2026-11-00-am
+2026-12-01 18:24:46,092 INFO Service 2026-11-29_1100: completed
+2026-12-01 18:25:08,398 INFO Service 2026-11-29_1600: 1 chunk(s)
+2026-12-01 18:25:11,543 INFO Volume: mean -45.5 dB, peak -19.7 dB
+2026-12-01 18:25:11,543 INFO Pass 1: transcribing full service (small, beam 1, no word timestamps - detection only)...
+2026-12-01 18:25:22,440 INFO Processing audio with duration 01:00:00.013
+2026-12-01 18:25:36,807 INFO VAD filter removed 23:39.389 of audio
+2026-12-01 18:34:37,488 INFO Homily located: 1564-2108 s (9.1 min), confidence 0.90 via rules
+2026-12-01 18:34:37,488 INFO   detect: Start set after Gospel closing at 1557s.
+2026-12-01 18:34:37,491 INFO   detect: End set before post-homily marker at 2108s.
+2026-12-01 18:34:37,491 INFO   detect: Duration 9.1 min is in the expected homily range.
+2026-12-01 18:34:55,340 INFO Pass 2: re-transcribing homily clip (large-v3-turbo, beam 5, no word timestamps)...
+2026-12-01 18:34:56,574 INFO Processing audio with duration 09:07.940
+2026-12-01 18:34:58,141 INFO VAD filter removed 00:35.864 of audio
+2026-12-01 18:41:01,515 INFO Transcript cleanup: join-repair
+2026-12-01 18:41:01,558 INFO Published to Dropbox/parish site: C:\Users\[user]\Dropbox\Homilies\2026-11-29_1600_homily-for-november-29-2026-4-00-pm
+2026-12-01 18:41:01,639 INFO Service 2026-11-29_1600: completed
